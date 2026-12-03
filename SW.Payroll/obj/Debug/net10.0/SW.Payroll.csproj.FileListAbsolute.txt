@@ -1,0 +1,11 @@
+/home/martell0x1/RiderProjects/Unit Testing/SW.Payroll/bin/Debug/net10.0/SW.Payroll.deps.json
+/home/martell0x1/RiderProjects/Unit Testing/SW.Payroll/bin/Debug/net10.0/SW.Payroll.dll
+/home/martell0x1/RiderProjects/Unit Testing/SW.Payroll/bin/Debug/net10.0/SW.Payroll.pdb
+/home/martell0x1/RiderProjects/Unit Testing/SW.Payroll/obj/Debug/net10.0/SW.Payroll.GeneratedMSBuildEditorConfig.editorconfig
+/home/martell0x1/RiderProjects/Unit Testing/SW.Payroll/obj/Debug/net10.0/SW.Payroll.AssemblyInfoInputs.cache
+/home/martell0x1/RiderProjects/Unit Testing/SW.Payroll/obj/Debug/net10.0/SW.Payroll.AssemblyInfo.cs
+/home/martell0x1/RiderProjects/Unit Testing/SW.Payroll/obj/Debug/net10.0/SW.Payroll.csproj.CoreCompileInputs.cache
+/home/martell0x1/RiderProjects/Unit Testing/SW.Payroll/obj/Debug/net10.0/SW.Payroll.dll
+/home/martell0x1/RiderProjects/Unit Testing/SW.Payroll/obj/Debug/net10.0/refint/SW.Payroll.dll
+/home/martell0x1/RiderProjects/Unit Testing/SW.Payroll/obj/Debug/net10.0/SW.Payroll.pdb
+/home/martell0x1/RiderProjects/Unit Testing/SW.Payroll/obj/Debug/net10.0/ref/SW.Payroll.dll
